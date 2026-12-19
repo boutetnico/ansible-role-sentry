@@ -29,7 +29,7 @@ Role Variables
 
 | Variable                         | Required | Default                | Choices   | Comments                                          |
 |----------------------------------|----------|------------------------|-----------|---------------------------------------------------|
-| sentry_version                   | true     | `26.11.0`              | string    | Git tag or branch to clone.                       |
+| sentry_version                   | true     | `26.12.1`              | string    | Git tag or branch to clone.                       |
 | sentry_install_dir               | true     | `/opt/sentry`          | string    |                                                   |
 | sentry_install_options           | true     |                        | string    | See `defaults/main.yml`.                          |
 | sentry_mail_host                 | true     | `smtp`                 | string    |                                                   |
@@ -105,7 +105,7 @@ Metric alerts on spans only support the aggregates Sentry allows there, e.g.
 Dependencies
 ------------
 
-- Docker
+- Docker 23.0 or newer
 - Git
 
 Example Playbook
